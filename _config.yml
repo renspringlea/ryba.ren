@@ -23,7 +23,7 @@ title: Grace Ryba
 description: >- # this means to ignore newlines until "baseurl:"
   Animal welfare, grantmaker, goalkeeper
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://ryba.ren" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://graceryba.com" # the base hostname & protocol for your site, e.g. http://example.com
 #twitter_username: jekyllrb
 #github_username:  jekyll
 repository: renspringlea/ryba.ren
