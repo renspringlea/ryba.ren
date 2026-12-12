@@ -1,0 +1,21 @@
+// Placeholder to allow defining custom styles that override everything else.
+// (Use `_sass/minima/custom-variables.scss` to override variable defaults)
+
+.book-cover {
+  float: right;
+  width: 33%;
+  margin: 0 0 1em 1.5em;
+}
+.book-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 600px) {
+  .book-cover {
+    float: none;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto 1.5em auto;
+  }
+}
